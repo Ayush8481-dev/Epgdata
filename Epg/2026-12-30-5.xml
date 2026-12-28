@@ -1,0 +1,800 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+  <channel id="2326">
+    <display-name>Firstpost</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Firstpost.png" />
+  </channel>
+  <channel id="2327">
+    <display-name>Lionsgate Play</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Lionsgate_Play.png" />
+  </channel>
+  <channel id="2352">
+    <display-name>Narikaa</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Narikaa.png" />
+  </channel>
+  <channel id="2353">
+    <display-name>Bharat Express</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Bharat_Express.png" />
+  </channel>
+  <channel id="2354">
+    <display-name>Friends TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Friends_TV.png" />
+  </channel>
+  <channel id="2423">
+    <display-name>Vande Bharat News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vande_Bharat.png" />
+  </channel>
+  <channel id="2424">
+    <display-name>Sun Marathi</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_Marathi.png" />
+  </channel>
+  <channel id="2433">
+    <display-name>E News79</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/E_News79.png" />
+  </channel>
+  <channel id="2434">
+    <display-name>M Nadu</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/M_Nadu.png" />
+  </channel>
+  <channel id="2435">
+    <display-name>Spondon</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Spondon.png" />
+  </channel>
+  <channel id="2436">
+    <display-name>Prime 9 News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Prime_9_News.png" />
+  </channel>
+  <channel id="2437">
+    <display-name>Wild Earth</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Wild_Earth.png" />
+  </channel>
+  <channel id="2742">
+    <display-name>Zee Kannada News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Kannada_News.png" />
+  </channel>
+  <channel id="2743">
+    <display-name>Power TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Power_TV.png" />
+  </channel>
+  <channel id="2750">
+    <display-name>Saga Music</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Saga_Music.png" />
+  </channel>
+  <channel id="2751">
+    <display-name>Saga Music Haryanvi</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Saga_Music_Haryanvi.png" />
+  </channel>
+  <channel id="2752">
+    <display-name>Ghaint Punjab</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ghaint_Punjab.png" />
+  </channel>
+  <channel id="2753">
+    <display-name>YRF Music</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/YRF_Music.png" />
+  </channel>
+  <channel id="2754">
+    <display-name>Sikh Ratnavali</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sikh_Ratnavali.png" />
+  </channel>
+  <channel id="2757">
+    <display-name>Zee Zest HD</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeZestHD.png" />
+  </channel>
+  <channel id="2759">
+    <display-name>DD North East</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_North_East.png" />
+  </channel>
+  <channel id="2761">
+    <display-name>Zee Anmol Cinema 2</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmolCinema2.png" />
+  </channel>
+  <channel id="2764">
+    <display-name>News State Bihar Jharkhand</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/NewsState_Bihar_JH.png" />
+  </channel>
+  <channel id="2765">
+    <display-name>BSTV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/BSTV.png" />
+  </channel>
+  <channel id="2766">
+    <display-name>BRAVE TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Brave_TV.png" />
+  </channel>
+  <channel id="2767">
+    <display-name>Sacchi Report</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sacchi_Report.png" />
+  </channel>
+  <channel id="2768">
+    <display-name>Jothi TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jothi_TV.png" />
+  </channel>
+  <channel id="2770">
+    <display-name>Har Khabar</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Har_Khabar.png" />
+  </channel>
+  <channel id="2771">
+    <display-name>Sadhna News MP CG</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sadhna_News_MP_CG.png" />
+  </channel>
+  <channel id="2772">
+    <display-name>India Daily 24x7</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/India_Daily_24x7.png" />
+  </channel>
+  <channel id="2773">
+    <display-name>Aaj Ki Khabar</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aaj_Ki_Khabar.png" />
+  </channel>
+  <channel id="2774">
+    <display-name>Power Kids TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Power_Kids_TV.png" />
+  </channel>
+  <channel id="2775">
+    <display-name>Grace TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Grace_TV.png" />
+  </channel>
+  <channel id="2777">
+    <display-name>Asian News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asian_News.png" />
+  </channel>
+  <channel id="2778">
+    <display-name>Tabbar Hits</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Tabbar_Hits.png" />
+  </channel>
+  <channel id="2779">
+    <display-name>Red Bull TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Red_Bull_TV.png" />
+  </channel>
+  <channel id="2780">
+    <display-name>R Bangla</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/R_Bangla.png" />
+  </channel>
+  <channel id="2782">
+    <display-name>ABC Australia</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/ABC_Australia.png" />
+  </channel>
+  <channel id="2783">
+    <display-name>Big TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Big_TV.png" />
+  </channel>
+  <channel id="2784">
+    <display-name>ISKCON Bangalore</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/ISKCON_Bangalore.png" />
+  </channel>
+  <channel id="2851">
+    <display-name>IN24 Live</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/IN24_Live.png" />
+  </channel>
+  <channel id="2854">
+    <display-name>KCM</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/KCM.png" />
+  </channel>
+  <channel id="2857">
+    <display-name>History TV18 Hindi NW18</display-name>
+  </channel>
+  <channel id="2862">
+    <display-name>Mahaa News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Mahaa_News.png" />
+  </channel>
+  <channel id="2914">
+    <display-name>BHI Channel</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/BHI.png" />
+  </channel>
+  <channel id="2916">
+    <display-name>Daily Post PHH</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Daily_Post_PHH.png" />
+  </channel>
+  <channel id="2917">
+    <display-name>Sadhna Gold</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sadhna_Gold.png" />
+  </channel>
+  <channel id="2918">
+    <display-name>WPN World Punjabi News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/WPN_World_Punjabi_News.png" />
+  </channel>
+  <channel id="2919">
+    <display-name>Firstpost NW18</display-name>
+  </channel>
+  <channel id="2932">
+    <display-name>99 TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/99TV.png" />
+  </channel>
+  <channel id="2933">
+    <display-name>NK TV Bangla</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/NKTV_Bangla.png" />
+  </channel>
+  <channel id="2934">
+    <display-name>Punjabi Hits</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Punjabi_Hits.png" />
+  </channel>
+  <channel id="2935">
+    <display-name>Pudhari News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Pudhari_News.png" />
+  </channel>
+  <channel id="2936">
+    <display-name>Oye Music</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Oye_Music.png" />
+  </channel>
+  <channel id="2937">
+    <display-name>Update India</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Update_India.png" />
+  </channel>
+  <channel id="2945">
+    <display-name>Tar TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Tar_TV.png" />
+  </channel>
+  <channel id="2946">
+    <display-name>National News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/National_News.png" />
+  </channel>
+  <channel id="2947">
+    <display-name>Jeewan Bhakti</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jeewan_Bhakti.png" />
+  </channel>
+  <channel id="2954">
+    <display-name>TV45</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/TV45.png" />
+  </channel>
+  <channel id="2957">
+    <display-name>Public First</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Public_First.png" />
+  </channel>
+  <channel id="2958">
+    <display-name>Tamilan Television</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Tamilan_Television.png" />
+  </channel>
+  <channel id="3004">
+    <display-name>Velicham Tv</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Velicham_Tv.png" />
+  </channel>
+  <channel id="3005">
+    <display-name>Rupashi Bangla</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Rupashi_Bangla.png" />
+  </channel>
+  <channel id="3006">
+    <display-name>Dhoom Music Bangla</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Dhoom_Music_Bangla.png" />
+  </channel>
+  <channel id="3007">
+    <display-name>AMV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/AMV.png" />
+  </channel>
+  <channel id="3008">
+    <display-name>Maya Tv</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Maya_Tv.png" />
+  </channel>
+  <channel id="3011">
+    <display-name>Lancs TV HD</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Lancs_TV_HD.png" />
+  </channel>
+  <channel id="3014">
+    <display-name>IPN News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/IPN_News.png" />
+  </channel>
+  <channel id="3016">
+    <display-name>TNI24</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/TNI24.png" />
+  </channel>
+  <channel id="3017">
+    <display-name>News Hour</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_Hour.png" />
+  </channel>
+  <channel id="3018">
+    <display-name>News 360</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_360.png" />
+  </channel>
+  <channel id="3019">
+    <display-name>Bangla Jago</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Bangla_Jago.png" />
+  </channel>
+  <channel id="3022">
+    <display-name>Unique TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Unique_Tv.png" />
+  </channel>
+  <channel id="3023">
+    <display-name>Janadesh News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Janadesh_News.png" />
+  </channel>
+  <channel id="3024">
+    <display-name>India TV Yoga Channel</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/IndiaTV_Yoga.png" />
+  </channel>
+  <channel id="3025">
+    <display-name>India TV Aap Ki Adalat</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aap_Ki_Adalat.png" />
+  </channel>
+  <channel id="3026">
+    <display-name>India TV Speed News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Speed_News.png" />
+  </channel>
+  <channel id="3028">
+    <display-name>BH OTT India Fest</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/BHStyle_Icon.png" />
+  </channel>
+  <channel id="3029">
+    <display-name>Bollywood Masala</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/bollywoodmasala.png" />
+  </channel>
+  <channel id="3031">
+    <display-name>Zee Telugu News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Telugu_News.png" />
+  </channel>
+  <channel id="3032">
+    <display-name>Pogo Kannada</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Pogo_Kan.png" />
+  </channel>
+  <channel id="3033">
+    <display-name>Pogo Malayalam</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Pogo_Mal.png" />
+  </channel>
+  <channel id="3034">
+    <display-name>Pogo Marathi</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Pogo_Mar.png" />
+  </channel>
+  <channel id="3035">
+    <display-name>Cartoon Network Kannada</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNKannada.png" />
+  </channel>
+  <channel id="3036">
+    <display-name>Cartoon Network Malayalam</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNMalayalam.png" />
+  </channel>
+  <channel id="3038">
+    <display-name>Amritwani TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Amritwani_TV.png" />
+  </channel>
+  <channel id="3039">
+    <display-name>Garvi Gujarat</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Garvi_Gujarat.png" />
+  </channel>
+  <channel id="3041">
+    <display-name>Bharat TV24</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Bharat_TV24.png" />
+  </channel>
+  <channel id="3042">
+    <display-name>News 24x7</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_24x7.png" />
+  </channel>
+  <channel id="3043">
+    <display-name>Prime Asia HD</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Prime_Asia_HD.png" />
+  </channel>
+  <channel id="3045">
+    <display-name>Tamil Janam</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Janam_Tamil.png" />
+  </channel>
+  <channel id="3048">
+    <display-name>BVG</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/BVG.png" />
+  </channel>
+  <channel id="3049">
+    <display-name>TNI Awaaz</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/TNI_Awaaz.png" />
+  </channel>
+  <channel id="3050">
+    <display-name>Indian News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Indian_News.png" />
+  </channel>
+  <channel id="3051">
+    <display-name>Zee Thirai HD</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeThiraiHD.png" />
+  </channel>
+  <channel id="3053">
+    <display-name>TNP News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/tnpnews.png" />
+  </channel>
+  <channel id="3058">
+    <display-name>News Capital Gujarat</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png" />
+  </channel>
+  <channel id="3059">
+    <display-name>Thanthi One</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Thanti_One.png" />
+  </channel>
+  <channel id="3060">
+    <display-name>Hiff Movies</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Hiff_Movies.png" />
+  </channel>
+  <channel id="3063">
+    <display-name>PR News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/PR_News.png" />
+  </channel>
+  <channel id="3064">
+    <display-name>Navsarjan Sanskruti News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nav_Sanskruti_News.png" />
+  </channel>
+  <channel id="3065">
+    <display-name>Bharat Nation</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Bharat_Nation.png" />
+  </channel>
+  <channel id="3066">
+    <display-name>Today 24 News UPUK</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Today_TV24_UPUK.png" />
+  </channel>
+  <channel id="3068">
+    <display-name>Bharat Update</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Bharat_Update.png" />
+  </channel>
+  <channel id="3069">
+    <display-name>Captain</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Captain.png" />
+  </channel>
+  <channel id="3070">
+    <display-name>Vistaar News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vistaar_News.png" />
+  </channel>
+  <channel id="3074">
+    <display-name>Shemaroo Filmy Gaane</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/smrfgn.png" />
+  </channel>
+  <channel id="3075">
+    <display-name>Shemaroo Bollywood</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/smrbol.png" />
+  </channel>
+  <channel id="3083">
+    <display-name>Sundrani TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sundrani_TV.png" />
+  </channel>
+  <channel id="3084">
+    <display-name>Taiwan Plus</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Taiwan_Plus.png" />
+  </channel>
+  <channel id="3085">
+    <display-name>SACH BEDHADAK</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sach_Bedhadak.png" />
+  </channel>
+  <channel id="3086">
+    <display-name>Naxatra News Hindi</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Naxatra_News_Hindi.png" />
+  </channel>
+  <channel id="3087">
+    <display-name>Sai TV Telugu</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sai_TV_Telugu.png" />
+  </channel>
+  <channel id="3088">
+    <display-name>Sun Neo HD</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/SUN_Neo.png" />
+  </channel>
+  <channel id="3090">
+    <display-name>KBC News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/kbcnews.png" />
+  </channel>
+  <channel id="3095">
+    <display-name>NDTV Marathi</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_Marathi.png" />
+  </channel>
+  <channel id="3096">
+    <display-name>Star Gold 2 HD</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png" />
+  </channel>
+  <channel id="3097">
+    <display-name>Star Gold Romance</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Romance.png" />
+  </channel>
+  <channel id="3098">
+    <display-name>Star Gold Thrills</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Thrills.png" />
+  </channel>
+  <channel id="3099">
+    <display-name>Star Pravah Picture</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture.png" />
+  </channel>
+  <channel id="3100">
+    <display-name>Star Pravah Picture HD</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture_HD.png" />
+  </channel>
+  <channel id="3104">
+    <display-name>Smriti Patra TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Smriti_Patra.png" />
+  </channel>
+  <channel id="3105">
+    <display-name>National Tv India</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/National_Tv_India.png" />
+  </channel>
+  <channel id="3106">
+    <display-name>News18 JKLH NW18</display-name>
+  </channel>
+  <channel id="3107">
+    <display-name>Bhakthi Siri</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/bhakhtisiri.png" />
+  </channel>
+  <channel id="3108">
+    <display-name>Garvi Gujarat Gujarati</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Garvi_Gujarat_Gujarati.png" />
+  </channel>
+  <channel id="3110">
+    <display-name>SB News 24x7</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/SB_News_24x7.png" />
+  </channel>
+  <channel id="3111">
+    <display-name>ATV India News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/ATV_INDIA_NEWS.png" />
+  </channel>
+  <channel id="3113">
+    <display-name>Jk Samachar News 24x7</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jk_Samachar_24x7.png" />
+  </channel>
+  <channel id="3115">
+    <display-name>Jay Jagannath</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jay_Jagannath.png" />
+  </channel>
+  <channel id="3117">
+    <display-name>Rajya 24 News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Rajya_24_News.png" />
+  </channel>
+  <channel id="3118">
+    <display-name>DD Swayam Prabha 23</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_23.png" />
+  </channel>
+  <channel id="3119">
+    <display-name>DD Swayam Prabha 24</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_24.png" />
+  </channel>
+  <channel id="3120">
+    <display-name>DD Swayam Prabha 25</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_25.png" />
+  </channel>
+  <channel id="3121">
+    <display-name>DD Swayam Prabha 26</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_26.png" />
+  </channel>
+  <channel id="3122">
+    <display-name>DD Swayam Prabha 27</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_27.png" />
+  </channel>
+  <channel id="3123">
+    <display-name>DD Swayam Prabha 28</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_28.png" />
+  </channel>
+  <channel id="3124">
+    <display-name>DD Swayam Prabha 29</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_29.png" />
+  </channel>
+  <channel id="3125">
+    <display-name>DD Swayam Prabha 30</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_30.png" />
+  </channel>
+  <channel id="3126">
+    <display-name>DD Swayam Prabha 31</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_31.png" />
+  </channel>
+  <channel id="3127">
+    <display-name>DD Swayam Prabha 32</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_32.png" />
+  </channel>
+  <channel id="3128">
+    <display-name>DD Swayam Prabha 33</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_33.png" />
+  </channel>
+  <channel id="3129">
+    <display-name>DD Swayam Prabha 34</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_34.png" />
+  </channel>
+  <channel id="3130">
+    <display-name>DD Swayam Prabha 35</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_35.png" />
+  </channel>
+  <channel id="3131">
+    <display-name>DD Swayam Prabha 36</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_36.png" />
+  </channel>
+  <channel id="3132">
+    <display-name>DD Swayam Prabha 37</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_37.png" />
+  </channel>
+  <channel id="3133">
+    <display-name>DD Swayam Prabha 38</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_38.png" />
+  </channel>
+  <channel id="3134">
+    <display-name>DD Swayam Prabha 39</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_39.png" />
+  </channel>
+  <channel id="3135">
+    <display-name>DD Swayam Prabha 40</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_40.png" />
+  </channel>
+  <channel id="3136">
+    <display-name>DD Sathee 1</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SATHEE_1.png" />
+  </channel>
+  <channel id="3137">
+    <display-name>DD Sathee 2</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SATHEE_2.png" />
+  </channel>
+  <channel id="3138">
+    <display-name>DD Sathee 3</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SATHEE_3.png" />
+  </channel>
+  <channel id="3139">
+    <display-name>DD Sathee 4</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SATHEE_4.png" />
+  </channel>
+  <channel id="3140">
+    <display-name>DD Sathee 5</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SATHEE_5.png" />
+  </channel>
+  <channel id="3141">
+    <display-name>DD Sathee 6</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SATHEE_6.png" />
+  </channel>
+  <channel id="3142">
+    <display-name>DD Sathee 7</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SATHEE_7.png" />
+  </channel>
+  <channel id="3143">
+    <display-name>Mahaa Max</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Mahaa_Max.png" />
+  </channel>
+  <channel id="3145">
+    <display-name>DD Sathee 8</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SATHEE_8.png" />
+  </channel>
+  <channel id="3146">
+    <display-name>All Women&apos;s Sports Network</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/AWSN.png" />
+  </channel>
+  <channel id="3152">
+    <display-name>News State Punjab Haryana Himachal</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_State_PB_HR_HM.png" />
+  </channel>
+  <channel id="3154">
+    <display-name>Bloomberg Originals</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" />
+  </channel>
+  <channel id="3155">
+    <display-name>Bloomberg TV+</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Bloomberg_TV.png" />
+  </channel>
+  <channel id="3162">
+    <display-name>Prabhu Vani Tv</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Prabhu_Vani_Tv.png" />
+  </channel>
+  <channel id="3163">
+    <display-name>Khabar 24x7 News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Khabar_24x7_News.png" />
+  </channel>
+  <channel id="3164">
+    <display-name>Shri News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Shri_News.png" />
+  </channel>
+  <channel id="3166">
+    <display-name>Live Times</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Live_Times.png" />
+  </channel>
+  <channel id="3167">
+    <display-name>Lok manch Marathi</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Lok_manch_Marathi.png" />
+  </channel>
+  <channel id="3168">
+    <display-name>Sky India Tv</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sky_India_Tv.png" />
+  </channel>
+  <channel id="3170">
+    <display-name>News 24 Tass</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_24_Tass.png" />
+  </channel>
+  <channel id="3171">
+    <display-name>Khabar 70</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Khabar_70.png" />
+  </channel>
+  <channel id="3172">
+    <display-name>India 24x7 Aap Tak TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aap_Tak_tv.png" />
+  </channel>
+  <channel id="3174">
+    <display-name>Malyalam Naaptol</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Malyalam_Naaptol.png" />
+  </channel>
+  <channel id="3175">
+    <display-name>Tamil Naaptol</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Tamil_Naaptol.png" />
+  </channel>
+  <channel id="3176">
+    <display-name>Telugu Naaptol</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Telugu_Naaptol.png" />
+  </channel>
+  <channel id="3177">
+    <display-name>Adhya Bhakti</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Adhya_Bhakti.png" />
+  </channel>
+  <channel id="3179">
+    <display-name>News Marathi 24x7</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/newsmarathi.png" />
+  </channel>
+  <channel id="3181">
+    <display-name>News Nation 81</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_Nation_81.png" />
+  </channel>
+  <channel id="3182">
+    <display-name>Animal Planet HD Telugu</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetHDTel.png" />
+  </channel>
+  <channel id="3183">
+    <display-name>Animal Planet Telugu</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetTel.png" />
+  </channel>
+  <channel id="3184">
+    <display-name>News Malayalam</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_Malayalam.png" />
+  </channel>
+  <channel id="3185">
+    <display-name>Kolkata News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Kolkata_News.png" />
+  </channel>
+  <channel id="3186">
+    <display-name>Public Asia</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Public_Asia.png" />
+  </channel>
+  <channel id="3187">
+    <display-name>Prabhu Sandesh</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Prabhu_Sandesh.png" />
+  </channel>
+  <channel id="3188">
+    <display-name>Shesh Khabar</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Shesh_Khabar.png" />
+  </channel>
+  <channel id="3189">
+    <display-name>Chanakya News India Rajasthan</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Chanakya_News_Ind_Raj.png" />
+  </channel>
+  <channel id="3190">
+    <display-name>Chanakya News National</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Chanakya_News_National.png" />
+  </channel>
+  <channel id="3191">
+    <display-name>S Bharat</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Bharat_Times.png" />
+  </channel>
+  <channel id="3192">
+    <display-name>AOne News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aone_News.png" />
+  </channel>
+  <channel id="3197">
+    <display-name>Patnagar Network News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Patnagar_News_Network.png" />
+  </channel>
+  <channel id="3201">
+    <display-name>Sana TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/sanatv.png" />
+  </channel>
+  <channel id="3203">
+    <display-name>Nation Khabar</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nation_Khabar.png" />
+  </channel>
+  <channel id="3204">
+    <display-name>Penta TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Penta_TV.png" />
+  </channel>
+  <channel id="3213">
+    <display-name>Gusto TV</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Gusto_TV.png" />
+  </channel>
+  <channel id="3214">
+    <display-name>Vertent Samachar Plus 24x7</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vertent_Samachar_Plus_24x7.png" />
+  </channel>
+  <channel id="3217">
+    <display-name>NE News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/NE_News.png" />
+  </channel>
+  <channel id="3218">
+    <display-name>STV24 News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/STV24_News.png" />
+  </channel>
+  <channel id="3219">
+    <display-name>Prajatantra TV Bharat</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Prajatantra_TV_Bharat.png" />
+  </channel>
+  <channel id="3220">
+    <display-name>Prime Bharat News</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Prime_Bharat_News.png" />
+  </channel>
+  <channel id="3221">
+    <display-name>Sri Naga Sai Mandir</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sri_Naga_Sai_Mandir.png" />
+  </channel>
+  <channel id="3223">
+    <display-name>Shark Tank India S5</display-name>
+    <icon src="https://jiotv.catchup.cdn.jio.com/dare_images/images/SharkTankIndia.png" />
+  </channel>
+</tv>
